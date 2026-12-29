@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do Corte à Mesa · Chef Solange Souza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#213F38; --verde2:#2E5349; --marrom:#A86A35; --creme:#F9F6EF; --texto:#2B2B2B; --cinza:#6B6F68; --branco:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Raleway',Arial,sans-serif;color:var(--texto);background:var(--creme);line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--verde);line-height:1.2}
+  img{display:block;width:100%;height:auto}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--marrom);font-weight:600}
+
+  /* HERO */
+  .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:var(--branco);overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(33,63,56,.15) 0%,rgba(33,63,56,.85) 100%)}
+  .hero .conteudo{position:relative;z-index:1;padding:64px 0;max-width:760px}
+  .hero .kicker{color:#E8C9A6}
+  .hero h1{color:var(--branco);font-size:clamp(34px,5.4vw,58px);margin:12px 0 18px}
+  .hero p.sub{font-size:19px;max-width:640px;opacity:.95}
+  .link-hero{display:inline-block;margin-top:28px;color:var(--branco);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.6);padding-bottom:3px;font-weight:600}
+
+  section{padding:80px 0}
+  .fundo-branco{background:var(--branco)}
+  .titulo-secao{margin-bottom:28px}
+  .titulo-secao h2{font-size:clamp(28px,3.4vw,40px);margin-top:8px}
+
+  /* PARA QUEM */
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .cartao{background:var(--branco);border-radius:14px;padding:28px;border:1px solid #E7E2D7}
+  .cartao h3{font-size:22px;margin-bottom:10px}
+
+  /* O QUE VOCE VAI ENCONTRAR */
+  .lista{list-style:none;display:grid;gap:14px}
+  .lista li{padding-left:34px;position:relative}
+  .lista li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:14px;border-radius:50%;background:var(--marrom)}
+
+  /* GALERIA */
+  .galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .galeria img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+  .galeria .alta{grid-row:span 2}
+  .galeria .alta img{aspect-ratio:auto;height:100%}
+
+  /* DENTRO DO EBOOK */
+  .capitulos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 32px;counter-reset:c}
+  .capitulos div{padding:14px 0;border-bottom:1px solid #E4DED1;display:flex;gap:16px;align-items:baseline}
+  .capitulos span{font-family:'Playfair Display',serif;color:var(--marrom);font-size:20px;min-width:34px}
+
+  /* AUTORA */
+  .autora{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:center}
+  .autora img{border-radius:16px;aspect-ratio:3/4;object-fit:cover}
+  .autora ul{margin:16px 0 0 18px}
+  .autora li{margin-bottom:8px}
+  .formacao{margin-top:22px;padding-top:20px;border-top:1px solid #E4DED1}
+  .formacao p{margin-bottom:6px}
+
+  /* COMPRA */
+  .compra{background:var(--verde);color:var(--branco);text-align:center;border-radius:22px;padding:56px 28px;max-width:720px;margin:0 auto}
+  .compra h2{color:var(--branco)}
+  .compra .kicker{color:#E8C9A6}
+  .preco{margin:24px 0 6px;font-family:'Playfair Display',serif;font-size:46px}
+  .preco small{display:block;font-family:'Raleway',sans-serif;font-size:15px;opacity:.85;margin-top:6px}
+  .detalhes{font-size:14px;opacity:.9;margin-top:10px}
+  .bumps{margin:28px auto 0;max-width:520px;text-align:left;border-top:1px solid rgba(255,255,255,.25);padding-top:18px}
+  .bumps p{margin-bottom:10px}
+  .bumps .linha{display:flex;justify-content:space-between;gap:16px;font-size:15px}
+  .botao{display:inline-block;margin-top:30px;background:var(--marrom);color:var(--branco);font-weight:700;text-decoration:none;padding:18px 40px;border-radius:999px;font-size:17px;letter-spacing:.02em}
+  .botao:hover{filter:brightness(1.08)}
+
+  footer{text-align:center;padding:40px 24px;color:var(--cinza);font-size:14px}
+
+  @media (max-width:860px){
+    .grid-2,.autora{grid-template-columns:1fr}
+    .galeria{grid-template-columns:1fr 1fr}
+    .galeria .alta{grid-row:auto}
+    .capitulos{grid-template-columns:1fr}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/hero.jpg" alt="Mesa de frios e buffet decorado com flores e plantas">
+  <div class="wrap conteudo">
+    <div class="kicker">Chef Solange Souza · Coleção Entre Sabores &amp; Detalhes</div>
+    <h1>Você sabe quanto cobrar pela sua mesa de frios?</h1>
+    <p class="sub">Um guia para montar, precificar e vender mesas de frios com mais segurança, do primeiro corte ao primeiro cliente.</p>
+    <a class="link-hero" href="#o-que-tem">Ver o que tem dentro</a>
+  </div>
+</header>
+
+<section class="fundo-branco" id="para-quem">
+  <div class="wrap">
+    <div class="titulo-secao">
+      <div class="kicker">Para quem é</div>
+      <h2>Para você que quer vender com organização</h2>
+    </div>
+    <div class="grid-2">
+      <div class="cartao">
+        <h3>Quem está começando</h3>
+        <p>Você quer vender mesas de frios em casa ou como renda extra e não sabe por onde começar: quantidades, preço, custos e proposta.</p>
+      </div>
+      <div class="cartao">
+        <h3>Quem já vende</h3>
+        <p>Você já tem clientes, mas o preço muda a cada evento. Quer ter processo, controle de custos e uma rotina de trabalho mais segura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="o-que-tem">
+  <div class="wrap">
+    <div class="titulo-secao">
+      <div class="kicker">O que você vai encontrar</div>
+      <h2>Do planejamento à entrega, em um único guia</h2>
+    </div>
+    <ul class="lista">
+      <li>Passo a passo para montar tábuas e mesas de frios, com quantidades para 10 a 100 pessoas.</li>
+      <li>Como calcular o custo de cada produto e chegar a um preço que cubra todos os gastos.</li>
+      <li>Modelos de ficha de custo, checklist do orçamento e proposta comercial.</li>
+      <li>Um plano de ação de 7 dias para sair da teoria e começar.</li>
+      <li>Orientações para vender em festas, encomendas e eventos especiais.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="fundo-branco" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="galeria">
+      <img class="alta" src="img/g1.jpg" alt="Tábua de frios com queijos, embutidos e frutas">
+      <img src="img/g2.jpg" alt="Tábua de queijos e frios com uvas e morangos">
+      <img src="img/g3.jpg" alt="Montagem de frios e queijos em travessa">
+      <img src="img/g4.jpg" alt="Mesa de frios com queijos e frutas vermelhas">
+      <img src="img/g5.jpg" alt="Pães artesanais em cesta">
+      <img src="img/g6.jpg" alt="Composição de frios com frutas secas e flores">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="titulo-secao">
+      <div class="kicker">Dentro do ebook</div>
+      <h2>Um caminho completo</h2>
+    </div>
+    <div class="capitulos">
+      <div><span>01</span> Queijos e embutidos</div>
+      <div><span>02</span> Quantidades e preparo</div>
+      <div><span>03</span> Tabelas de 10 a 100 pessoas</div>
+      <div><span>04</span> Montagem de tábuas</div>
+      <div><span>05</span> Espelhamento e apresentação</div>
+      <div><span>06</span> Fundamentos e estratégias</div>
+      <div><span>07</span> Checklist de montagem</div>
+      <div><span>08</span> Guia prático de negócio</div>
+      <div><span>09</span> Caso prático e precificação</div>
+      <div><span>10</span> Primeiros clientes e proposta</div>
+    </div>
+  </div>
+</section>
+
+<section class="fundo-branco" id="autora">
+  <div class="wrap autora">
+    <img src="img/autora.jpg" alt="Chef Solange Souza">
+    <div>
+      <div class="kicker">Sobre a autora</div>
+      <h2 style="margin:8px 0 14px">Chef Solange Souza</h2>
+      <p>Empresária à frente da Realizzato Eventos e chef do Buffet Realizzato. Idealizadora do Connecta Chefs, mentora e escritora.</p>
+      <ul>
+        <li>Gestora de eventos desde 2012.</li>
+        <li>Atuando com buffet desde 2016.</li>
+      </ul>
+      <div class="formacao">
+        <p><strong>Formação</strong></p>
+        <p>Graduação em Gastronomia (Unicambury-GO).</p>
+        <p>Pós-graduação em Docência Universitária (ICG-GO) e em Eventos (PUC-GO).</p>
+        <p>Graduação em Pedagogia (UNIFAN-GO).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="compra">
+  <div class="wrap">
+    <div class="compra">
+      <div class="kicker">Do Corte à Mesa</div>
+      <h2>Comece hoje a montar seu método</h2>
+      <div class="preco">R$ 47,00<small>à vista · [confirmar parcelamento na Kiwify]</small></div>
+      <div class="detalhes">[Confirmar garantia e forma de entrega na Kiwify antes de publicar]</div>
+
+      <div class="bumps">
+        <p><strong>Leve também, antes de finalizar:</strong></p>
+        <div class="linha"><span>Guia de Receitas e Fichas Técnicas</span><span>R$ 22,00</span></div>
+        <div class="linha"><span>Kit de Modelos de Custo, Proposta e Controle</span><span>R$ 12,00</span></div>
+        <div class="linha"><span>Orientações para Montar Encomendas para Festas</span><span>R$ 17,00</span></div>
+      </div>
+
+      <a class="botao" href="#">Quero começar agora</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Realizzato Eventos e Locação Ltda. · Coleção Entre Sabores &amp; Detalhes
+</footer>
+
+</body>
+</html>
